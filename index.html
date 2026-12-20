@@ -7,19 +7,19 @@
   <meta name="description" content="Λογιστική, φορολογία, μισθοδοσία και ψηφιακή οργάνωση επιχειρήσεων στα Τρίκαλα και πανελλαδικά. Προσωπική υποστήριξη με σύγχρονα εργαλεία, ERP και myDATA.">
   <meta name="theme-color" content="#050e1d">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://lone-side.github.io/dpeconsolutions-site/">
+  <link rel="canonical" href="https://www.dpeconomy.dpdns.org/">
   <meta property="og:locale" content="el_GR">
   <meta property="og:type" content="website">
   <meta property="og:title" content="D.P. Accounting Solutions — Λογιστική με τεχνολογική αντίληψη">
   <meta property="og:description" content="Προσωπική λογιστική υποστήριξη και σύγχρονη ψηφιακή οργάνωση για επιχειρήσεις.">
-  <meta property="og:image" content="https://lone-side.github.io/dpeconsolutions-site/assets/og-image-2026.png">
-  <meta property="og:url" content="https://lone-side.github.io/dpeconsolutions-site/">
+  <meta property="og:image" content="https://www.dpeconomy.dpdns.org/assets/og-image-2026.png">
+  <meta property="og:url" content="https://www.dpeconomy.dpdns.org/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home-2027.css?v=1.0">
+  <link rel="preload" href="assets/fonts/noto-serif-display-greek-4a2bfe.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-display-greek-f3ac34.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=1.0">
+  <link rel="stylesheet" href="home-2027.css?v=1.2">
   <link rel="stylesheet" href="motion-3d.css?v=1.1">
   <script>try{matchMedia("(prefers-reduced-motion:reduce)").matches||(document.documentElement.className+=" m3d")}catch(e){}</script>
   <script type="application/ld+json">
@@ -27,13 +27,15 @@
     "@context":"https://schema.org",
     "@type":"AccountingService",
     "name":"D.P. Accounting Solutions",
-    "url":"https://lone-side.github.io/dpeconsolutions-site/",
-    "image":"https://lone-side.github.io/dpeconsolutions-site/assets/og-image-2026.png",
-    "logo":"https://lone-side.github.io/dpeconsolutions-site/assets/logo-dp-gold.png",
+    "url":"https://www.dpeconomy.dpdns.org/",
+    "image":"https://www.dpeconomy.dpdns.org/assets/og-image-2026.png",
+    "logo":"https://www.dpeconomy.dpdns.org/assets/logo-dp-gold.png",
     "email":"dpeconsolutions@gmail.com",
     "telephone":"+302431076222",
     "areaServed":["Τρίκαλα","Θεσσαλία","Ελλάδα"],
-    "address":{"@type":"PostalAddress","addressLocality":"Τρίκαλα","addressCountry":"GR"},
+    "address":{"@type":"PostalAddress","streetAddress":"Βενιζέλου 4","addressLocality":"Τρίκαλα","addressRegion":"Θεσσαλία","addressCountry":"GR"},
+    "hasMap":"https://www.google.com/maps/search/?api=1&query=%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85+4+%CE%A4%CF%81%CE%AF%CE%BA%CE%B1%CE%BB%CE%B1",
+    "makesOffer":{"@type":"Offer","name":"Δωρεάν πρώτη συνάντηση γνωριμίας (30 λεπτά)","price":"0","priceCurrency":"EUR"},
     "knowsAbout":["Λογιστική","Φορολογία","Μισθοδοσία","myDATA","ERP","Χρηματοδοτικά προγράμματα"]
   }
   </script>
@@ -50,6 +52,7 @@
       <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span><span class="sr-only">Μενού</span></button>
       <nav class="site-nav" id="siteNav" aria-label="Κύρια πλοήγηση">
         <a href="#services">Υπηρεσίες</a>
+        <a href="#radar">Προθεσμίες</a>
         <a href="#technology">Τεχνολογία</a>
         <a href="#firm">Το γραφείο</a>
         <a href="tools.html">Εργαλεία</a>
@@ -69,9 +72,11 @@
           <h1>Η λογιστική σας,<br><em>σε σύγχρονη τροχιά.</em></h1>
           <p class="hero-lead">Προσωπική λογιστική και φοροτεχνική υποστήριξη, ενισχυμένη με ERP, myDATA και ψηφιακές ροές που κάνουν την καθημερινότητα της επιχείρησής σας πιο καθαρή.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#contact">Ζητήστε πρώτη επικοινωνία <span aria-hidden="true">↗</span></a>
+            <a class="button primary" href="#contact">Κλείστε δωρεάν πρώτη συνάντηση <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="tel:+302431076222"><span class="pulse-dot"></span> 24310&nbsp;76222</a>
+            <a class="button secondary booking-link" data-booking href="#" target="_blank" rel="noopener" hidden>Διαλέξτε ώρα online <span aria-hidden="true">↗</span></a>
           </div>
+          <p class="hero-offer"><span aria-hidden="true">◆</span> 30′ γνωριμίας · χωρίς χρέωση και δέσμευση · στο γραφείο (Βενιζέλου 4) ή online</p>
           <ul class="trust-strip" aria-label="Βασικά χαρακτηριστικά">
             <li><span class="trust-index">01</span><strong>Αδειούχος λογιστής</strong><small>Β’ τάξης</small></li>
             <li><span class="trust-index">02</span><strong>ERP &amp; myDATA</strong><small>τεχνολογική εξειδίκευση</small></li>
@@ -105,6 +110,7 @@
 
     <!-- ═══════════════ PILLARS BAND ═══════════════ -->
     <section class="pillars-band" aria-label="Οι αρχές μας">
+      <h2 class="sr-only">Οι αρχές μας</h2>
       <div class="shell pillars-grid">
         <article class="reveal"><span class="pillar-num">I</span><h3>Συνέπεια</h3><p>Κάθε υποχρέωση σε τεκμηριωμένη, ελέγξιμη ροή — τίποτα στην τύχη.</p></article>
         <article class="reveal"><span class="pillar-num">II</span><h3>Τεχνολογία</h3><p>ERP, myDATA και ψηφιακές ροές στην υπηρεσία της λογιστικής κρίσης.</p></article>
@@ -157,12 +163,37 @@
       </div>
     </section>
 
+    <!-- ═══════════════ ΦΟΡΟΛΟΓΙΚΟ ΡΑΝΤΑΡ ═══════════════ -->
+    <section class="radar-section" id="radar" aria-labelledby="radarTitle">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div><span class="section-code">[ 03 / ΦΟΡΟΛΟΓΙΚΟ ΡΑΝΤΑΡ ]</span><h2 id="radarTitle">Οι επόμενες προθεσμίες,<br><em>με μια ματιά.</em></h2></div>
+          <p>Οι βασικές επαναλαμβανόμενες υποχρεώσεις των επόμενων εβδομάδων. Ενημερώνεται αυτόματα κάθε μέρα.</p>
+        </div>
+        <div class="radar-layout reveal">
+          <div class="radar-next" aria-live="polite">
+            <span class="radar-badge" id="radarBadge">ΕΠΟΜΕΝΗ ΠΡΟΘΕΣΜΙΑ</span>
+            <h3 id="radarName">Φόρτωση…</h3>
+            <p id="radarMeta"></p>
+            <div class="radar-count" id="radarCount" aria-label="Αντίστροφη μέτρηση">
+              <div><b data-u="d">—</b><small>ΗΜΕΡΕΣ</small></div>
+              <div><b data-u="h">—</b><small>ΩΡΕΣ</small></div>
+              <div><b data-u="m">—</b><small>ΛΕΠΤΑ</small></div>
+            </div>
+            <a class="button primary" href="#contact">Θέλω να τις παρακολουθείτε για εμένα <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="radar-list" id="radarList" aria-label="Επόμενες προθεσμίες"></ol>
+        </div>
+        <p class="radar-note">Ενδεικτικές ημερομηνίες γενικής ενημέρωσης· δεν καλύπτουν έκτακτες παρατάσεις ή ειδικές περιπτώσεις. Επιβεβαιώνονται πάντα από ΑΑΔΕ / e-ΕΦΚΑ πριν από κάθε ενέργεια.</p>
+      </div>
+    </section>
+
     <!-- ═══════════════ TECHNOLOGY · LIVE TERMINAL ═══════════════ -->
     <section class="technology-section" id="technology">
       <div class="tech-mesh" aria-hidden="true"></div>
       <div class="shell tech-layout">
         <div class="tech-copy reveal">
-          <span class="section-code light">[ 03 / TECHNOLOGY ]</span>
+          <span class="section-code light">[ 04 / TECHNOLOGY ]</span>
           <p class="overline coral">TECH-ENABLED ACCOUNTING</p>
           <h2>Λιγότερη τριβή.<br>Περισσότερη <em>εικόνα.</em></h2>
           <p>Η τεχνολογία δεν αντικαθιστά τη λογιστική κρίση. Την υποστηρίζει με καθαρότερες ροές, καλύτερη ιχνηλασιμότητα και έγκαιρη ενημέρωση.</p>
@@ -186,7 +217,7 @@
     <!-- ═══════════════ AUDIENCE ═══════════════ -->
     <section class="audience-section">
       <div class="shell">
-        <div class="section-head reveal"><div><span class="section-code">[ 04 / WHO WE HELP ]</span><h2>Σχεδιασμένο γύρω από<br><em>την πραγματική σας καθημερινότητα.</em></h2></div></div>
+        <div class="section-head reveal"><div><span class="section-code">[ 05 / WHO WE HELP ]</span><h2>Σχεδιασμένο γύρω από<br><em>την πραγματική σας καθημερινότητα.</em></h2></div></div>
         <div class="audience-grid">
           <article class="reveal"><span>Α</span><h3>Ελεύθεροι επαγγελματίες</h3><p>Απλή, έγκαιρη καθοδήγηση χωρίς περιττή πολυπλοκότητα.</p></article>
           <article class="reveal"><span>Β</span><h3>Μικρές &amp; μεσαίες επιχειρήσεις</h3><p>Συνεπής λογιστική ροή και καλύτερη εικόνα των υποχρεώσεων.</p></article>
@@ -199,17 +230,29 @@
     <!-- ═══════════════ THE FIRM · QUOTE ═══════════════ -->
     <section class="firm-section" id="firm">
       <div class="shell firm-grid reveal">
-        <div class="firm-portrait" aria-hidden="true"><span class="firm-mark">DP</span><span class="firm-frame"></span></div>
+        <aside class="office-card" aria-label="Στοιχεία γραφείου">
+          <span class="office-code">ΤΟ ΓΡΑΦΕΙΟ</span>
+          <address>
+            <strong>Βενιζέλου 4</strong>
+            <span>Τρίκαλα, Θεσσαλία</span>
+          </address>
+          <!-- TODO: ωράριο λειτουργίας — να προστεθεί μόλις επιβεβαιωθεί από το γραφείο (και στο JSON-LD ως openingHours). -->
+          <ul class="office-lines">
+            <li><small>ΤΗΛΕΦΩΝΟ</small><a href="tel:+302431076222">24310 76222</a></li>
+            <li><small>EMAIL</small><a href="mailto:dpeconsolutions@gmail.com">dpeconsolutions@gmail.com</a></li>
+            <li><small>ΕΞΥΠΗΡΕΤΗΣΗ</small><span>Στο γραφείο &amp; πανελλαδικά online</span></li>
+          </ul>
+          <a class="office-map" href="https://www.google.com/maps/search/?api=1&amp;query=%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85+4+%CE%A4%CF%81%CE%AF%CE%BA%CE%B1%CE%BB%CE%B1" target="_blank" rel="noopener noreferrer">Οδηγίες στον χάρτη <span aria-hidden="true">↗</span></a>
+        </aside>
         <div class="firm-copy">
-          <span class="section-code">[ 04b / THE FIRM ]</span>
+          <span class="section-code">[ 06 / THE FIRM ]</span>
           <blockquote class="firm-quote"><span class="quote-mark" aria-hidden="true">“</span>Κάθε αίτημα φτάνει σε άνθρωπο που γνωρίζει το αντικείμενο — <em>όχι σε αυτόματη ουρά.</em></blockquote>
-          <p class="firm-lead">Η D.P. Accounting Solutions είναι λογιστικό γραφείο με φυσική βάση στα Τρίκαλα και πανελλαδική εξυπηρέτηση μέσω ψηφιακών ροών.</p>
+          <p class="firm-lead">Η D.P. Accounting Solutions είναι λογιστικό γραφείο στο κέντρο των Τρικάλων (Βενιζέλου 4), με πανελλαδική εξυπηρέτηση μέσω ψηφιακών ροών.</p>
           <ul class="firm-points">
             <li><span>✓</span> Αδειούχος λογιστής Β’ τάξης, με τεκμηριωμένη πορεία και συνεχή ενημέρωση.</li>
             <li><span>✓</span> Πρακτική εξοικείωση με ERP, myDATA και τις σύγχρονες ψηφιακές ροές της λογιστικής.</li>
             <li><span>✓</span> Προσωπική, σαφής ενημέρωση σε κάθε βήμα — χωρίς ασάφεια και χωρίς υπερβολές.</li>
           </ul>
-          <p class="firm-note">Στοιχεία υπεύθυνου, φωτογραφία και αναλυτικό βιογραφικό προστίθενται σύντομα απευθείας από το γραφείο.</p>
         </div>
       </div>
     </section>
@@ -217,7 +260,7 @@
     <!-- ═══════════════ PROCESS · TIMELINE ═══════════════ -->
     <section class="process-section">
       <div class="shell process-layout">
-        <div class="process-intro reveal"><span class="section-code">[ 05 / PROCESS ]</span><p class="overline">Μία απλή αρχή</p><h2>Πρώτα καταλαβαίνουμε.<br><em>Μετά οργανώνουμε.</em></h2></div>
+        <div class="process-intro reveal"><span class="section-code">[ 07 / PROCESS ]</span><p class="overline">Μία απλή αρχή</p><h2>Πρώτα καταλαβαίνουμε.<br><em>Μετά οργανώνουμε.</em></h2></div>
         <ol class="timeline">
           <li class="reveal"><span class="tl-dot" aria-hidden="true"></span><span class="tl-num">01</span><div><h3>Σύντομη επικοινωνία</h3><p>Μας περιγράφετε την επιχείρηση και το βασικό σας ζητούμενο.</p></div></li>
           <li class="reveal"><span class="tl-dot" aria-hidden="true"></span><span class="tl-num">02</span><div><h3>Χαρτογράφηση αναγκών</h3><p>Καταγράφουμε υποχρεώσεις, τρόπο συνεργασίας και σημεία που χρειάζονται οργάνωση.</p></div></li>
@@ -231,24 +274,32 @@
     <section class="contact-section" id="contact">
       <div class="shell contact-layout">
         <div class="contact-copy reveal">
-          <span class="section-code light">[ 06 / CONTACT ]</span>
-          <p class="overline coral">START A CONVERSATION</p>
-          <h2>Ας οργανώσουμε<br><em>το επόμενο βήμα.</em></h2>
-          <p>Στείλτε μας τα βασικά στοιχεία και θα επικοινωνήσουμε μαζί σας για να καταλάβουμε τι πραγματικά χρειάζεστε.</p>
-          <div class="direct-contact"><a href="tel:+302431076222"><small>ΤΗΛΕΦΩΝΟ</small><strong>24310&nbsp;76222</strong></a><a href="mailto:dpeconsolutions@gmail.com"><small>EMAIL</small><strong>dpeconsolutions@gmail.com</strong></a></div>
+          <span class="section-code light">[ 08 / CONTACT ]</span>
+          <p class="overline coral">ΔΩΡΕΑΝ ΠΡΩΤΗ ΣΥΝΑΝΤΗΣΗ</p>
+          <h2>30 λεπτά για<br><em>καθαρή εικόνα.</em></h2>
+          <p>Κλείστε μια δωρεάν, χωρίς δέσμευση συνάντηση γνωριμίας — στο γραφείο, online ή τηλεφωνικά. Θα επικοινωνήσουμε μαζί σας για να ορίσουμε ημέρα και ώρα.</p>
+          <ul class="offer-list">
+            <li><span>01</span><div><strong>Εικόνα υποχρεώσεων</strong><small>Τι ισχύει για τη μορφή και τη δραστηριότητά σας.</small></div></li>
+            <li><span>02</span><div><strong>Τι λείπει ή εκκρεμεί</strong><small>Σημεία που χρειάζονται προσοχή ή οργάνωση.</small></div></li>
+            <li><span>03</span><div><strong>Σαφής πρόταση</strong><small>Αντικείμενο, τρόπος συνεργασίας και αμοιβή — γραπτά.</small></div></li>
+          </ul>
+          <div class="contact-booking" data-booking-wrap hidden><a class="button primary booking-link" data-booking href="#" target="_blank" rel="noopener" hidden>Διαλέξτε ώρα online <span aria-hidden="true">↗</span></a><small>ή συμπληρώστε τη φόρμα και θα σας καλέσουμε</small></div>
+          <div class="direct-contact"><a href="tel:+302431076222"><small>ΤΗΛΕΦΩΝΟ</small><strong>24310&nbsp;76222</strong></a><a href="mailto:dpeconsolutions@gmail.com"><small>EMAIL</small><strong>dpeconsolutions@gmail.com</strong></a><a href="https://www.google.com/maps/search/?api=1&amp;query=%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85+4+%CE%A4%CF%81%CE%AF%CE%BA%CE%B1%CE%BB%CE%B1" target="_blank" rel="noopener noreferrer"><small>ΓΡΑΦΕΙΟ</small><strong>Βενιζέλου 4, Τρίκαλα</strong></a></div>
         </div>
         <form class="contact-form reveal" action="https://formsubmit.co/dpeconsolutions@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Νέο αίτημα επικοινωνίας — D.P. Accounting Solutions">
+          <input type="hidden" name="_subject" value="Αίτημα δωρεάν πρώτης συνάντησης — D.P. Accounting Solutions">
           <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://lone-side.github.io/dpeconsolutions-site/thanks.html">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://www.dpeconomy.dpdns.org/thanks.html">
           <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="Πηγή" id="leadSource" value="άμεση επίσκεψη">
           <div class="field"><label for="contactName">Ονοματεπώνυμο</label><input id="contactName" name="Ονοματεπώνυμο" type="text" autocomplete="name" required placeholder="Το όνομά σας"></div>
           <div class="form-row"><div class="field"><label for="contactEmail">Email</label><input id="contactEmail" name="Email" type="email" autocomplete="email" required placeholder="name@example.gr"></div><div class="field"><label for="contactPhone">Τηλέφωνο</label><input id="contactPhone" name="Τηλέφωνο" type="tel" autocomplete="tel" placeholder="69…"></div></div>
           <div class="field"><label for="contactNeed">Τι χρειάζεστε;</label><select id="contactNeed" name="Αντικείμενο"><option>Λογιστική υποστήριξη επιχείρησης</option><option>Φορολογική καθοδήγηση</option><option>Μισθοδοσία</option><option>Έναρξη / νέα επιχείρηση</option><option>Χρηματοδοτικό πρόγραμμα</option><option>Άλλο</option></select></div>
+          <div class="field"><label for="contactMode">Πώς προτιμάτε τη συνάντηση;</label><select id="contactMode" name="Τρόπος συνάντησης"><option>Στο γραφείο (Βενιζέλου 4)</option><option>Online (βιντεοκλήση)</option><option>Τηλεφωνικά</option></select></div>
           <div class="field"><label for="contactMessage">Σύντομη περιγραφή</label><textarea id="contactMessage" name="Μήνυμα" rows="4" placeholder="Πείτε μας με λίγες λέξεις το βασικό σας ζητούμενο"></textarea></div>
           <label class="consent"><input type="checkbox" name="Συναίνεση" value="ναι" required><span>Έχω διαβάσει την <a href="privacy.html">Πολιτική Απορρήτου</a> και κατανοώ ότι τα στοιχεία θα χρησιμοποιηθούν για την απάντηση στο αίτημά μου.</span></label>
-          <button class="button primary form-submit" type="submit">Αποστολή αιτήματος <span>↗</span></button>
+          <button class="button primary form-submit" type="submit">Κλείστε τη συνάντηση <span>↗</span></button>
           <p class="form-note">Τα στοιχεία χρησιμοποιούνται αποκλειστικά για την απάντηση στο αίτημά σας.</p>
         </form>
       </div>
@@ -257,11 +308,12 @@
 
   <footer class="footer">
     <div class="shell footer-main"><div class="footer-brand"><span class="brand-mark"><span>DP</span></span><div><strong>D.P. Accounting Solutions</strong><p>Λογιστική με τεχνολογική αντίληψη και προσωπική ευθύνη.</p></div></div><div class="footer-links"><div><small>ΠΛΟΗΓΗΣΗ</small><a href="#services">Υπηρεσίες</a><a href="consulting.html">Συμβουλευτική</a><a href="tools.html">Εργαλεία</a><a href="blog.html">Άρθρα</a></div><div><small>ΧΡΗΣΙΜΑ</small><a href="faq.html">Συχνές ερωτήσεις</a><a href="case-studies.html">Ροές εργασίας</a><a href="privacy.html">Πολιτική Απορρήτου</a><a href="sitemap.xml">Sitemap</a></div></div></div>
-    <div class="shell footer-bottom"><span>© <span id="year"></span> D.P. Accounting Solutions</span><span>Τρίκαλα · Ελλάδα</span><button type="button" id="themeToggle" aria-label="Ενεργοποίηση σκοτεινού ή φωτεινού θέματος"><span aria-hidden="true">◐</span> THEME</button></div>
+    <div class="shell footer-bottom"><span>© <span id="year"></span> D.P. Accounting Solutions</span><span>Βενιζέλου 4 · Τρίκαλα</span></div>
   </footer>
-  <nav class="mobile-actions" aria-label="Γρήγορες ενέργειες"><a href="tel:+302431076222">Κλήση</a><a href="#contact">Επικοινωνία ↗</a></nav>
-  <script src="site-2026.js?v=1.0" defer></script>
+  <nav class="mobile-actions" aria-label="Γρήγορες ενέργειες"><a href="tel:+302431076222">Κλήση</a><a href="#contact">Δωρεάν συνάντηση ↗</a></nav>
+  <script src="site-2026.js?v=1.2" defer></script>
   <script src="motion-3d.js?v=1.1" defer></script>
   <script src="home-2027.js?v=1.0" defer></script>
+  <script src="radar.js?v=1.0" defer></script>
 </body>
 </html>

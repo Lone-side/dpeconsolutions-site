@@ -1,123 +1,82 @@
-# D.P. Accounting Solutions Website
+# D.P. Accounting Solutions — Website
 
-Professional accounting services website with Greek tax calculator functionality.
+Στατικό site (GitHub Pages, χωρίς build step) του λογιστικού γραφείου D.P. Accounting Solutions, Βενιζέλου 4, Τρίκαλα.
 
-## Project Structure
+**Live:** https://www.dpeconomy.dpdns.org/ (custom domain μέσω `CNAME`)
+
+## Δομή
 
 ```
-dpeconsolutions-site/
-├── index.html              # Main homepage
-├── consulting.html         # Consulting profile page
-├── faq.html               # FAQ page
-├── case-studies.html      # Case studies
-├── funding.html           # Funding/grants information
-├── privacy.html           # Privacy policy
-├── thanks.html            # Thank you page (form submission)
-├── 404.html               # Custom 404 page
-├── styles.css             # Main stylesheet (v5.0)
-├── styles-consulting.css  # Consulting page theme
-├── script.js              # Main JavaScript (v5.0)
-├── script-consulting.js   # Consulting page script
-├── calculator-core.js     # Shared calculator logic (ES module)
-├── sitemap.xml            # XML sitemap for SEO
-├── robots.txt             # Search engine directives
-└── assets/
-    ├── logo-dp-gold.png   # Primary logo
-    ├── favicon.svg        # Site favicon
-    ├── og-image.jpg       # Open Graph image
-    └── *.svg              # Service icons
+index.html                 Αρχική (hero, υπηρεσίες, Φορολογικό Ραντάρ, γραφείο, φόρμα)
+home-2027.css / .js        Στυλ & «τερματικό» αρχικής
+site-2026.js               Κοινό JS αρχικής/privacy (nav, reveal, φόρμα, utm_source)
+radar.js                   Φορολογικό Ραντάρ (διαβάζει data/deadlines.json)
+motion-3d.css / .js        3D/tilt εφέ (σέβεται prefers-reduced-motion)
+pages-2026.css / .js       Υποσελίδες (services/, blog/, faq, tools, κ.λπ.)
+site-2026.css              Στυλ privacy.html
+data/deadlines.json        Αυτόματα παραγόμενες προθεσμίες (ΜΗΝ το επεξεργάζεστε)
+data/overrides.json        Χειροκίνητες έκτακτες/ετήσιες προθεσμίες & παρατάσεις
+scripts/build-deadlines.mjs  Παράγει το deadlines.json (τρέχει καθημερινά από GitHub Action)
+scripts/set-base-url.mjs   Αλλάζει το δημόσιο domain σε όλα τα αρχεία
+scripts/set-booking-url.mjs  Ενεργοποιεί/κρύβει τα κουμπιά online κράτησης
+fonts.css + assets/fonts/  Τοπικά fonts (χωρίς Google Fonts)
+site.config.json           Τρέχον base URL και booking URL
+docs/launch-checklist.md   Βήματα προώθησης (Google Business Profile, social, κριτικές)
 ```
 
-## Features
-
-### Tax Calculator
-- Progressive tax calculation for Greek income tax
-- Supports salary, business income, and rental income
-- Child deduction credits with phased reduction
-- Advance payment calculations
-- Export to CSV and Print/PDF functionality
-
-### Theme System
-- 4 built-in themes: Dark, Greige, Grey, Light
-- Automatic persistence via localStorage
-- Theme selector in footer
-
-### Meeting Booking
-- Quick slot suggestions
-- iCalendar (.ics) file generation
-- Email notification via FormSubmit.co
-
-## Local Development
-
-Since the site uses standard JavaScript (no build step required), you can serve it locally:
+## Τοπική προβολή
 
 ```bash
-# Using Python
-python -m http.server 8000
-
-# Using Node.js
-npx serve
-
-# Using PHP
-php -S localhost:8000
+python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000 in your browser.
+Άνοιγμα: http://localhost:8000
 
-## Deployment
+## Αλλαγή domain (π.χ. όταν αγοραστεί .gr)
 
-The site is deployed to GitHub Pages:
-
-**Live URL:** https://lone-side.github.io/dpeconsolutions-site/
-
-### Manual Deploy
-1. Push changes to main branch
-2. GitHub Pages automatically deploys from root
-
-### Build for Production
 ```bash
-# Optional: Run build script for minification
-./build.sh
+node scripts/set-base-url.mjs --check
 ```
 
-## Calculator Logic
+```bash
+node scripts/set-base-url.mjs https://www.νέο-domain.gr/
+```
 
-The tax calculator implements Greek tax law:
+Μετά: ενημέρωση `CNAME`, ρύθμιση custom domain + «Enforce HTTPS» στο GitHub → Settings → Pages, και νέα υποβολή sitemap στο Google Search Console.
 
-### Income Tax Brackets (2024-2025)
-| Income Range | Rate |
-|-------------|------|
-| 0 - 10,000 | 9% |
-| 10,001 - 20,000 | 22% |
-| 20,001 - 30,000 | 28% |
-| 30,001 - 40,000 | 36% |
-| 40,001+ | 44% |
+## Online κράτηση
 
-### Child Credits
-| Children | Credit |
-|----------|--------|
-| 0 | 0 |
-| 1 | 900 |
-| 2 | 1,120 |
-| 3 | 1,340 |
-| 4 | 1,580 |
-| 5 | 1,780 |
-| 6+ | +220/child |
+```bash
+node scripts/set-booking-url.mjs https://calendar.app.google/XXXX
+```
 
-Credits are reduced by 20 per 1,000 income above 12,000.
+```bash
+node scripts/set-booking-url.mjs --off
+```
 
-## Browser Support
+Χωρίς URL τα κουμπιά έχουν `hidden` (κανένα νεκρό link).
 
-- Chrome 80+
-- Firefox 75+
-- Safari 13+
-- Edge 80+
+## Φορολογικό Ραντάρ
 
-## License
+- Το `.github/workflows/deadlines.yml` τρέχει κάθε μέρα 04:00 UTC, ξαναχτίζει το `data/deadlines.json` και κάνει commit αν άλλαξε.
+- Επαναλαμβανόμενες προθεσμίες: κανόνες στο `scripts/build-deadlines.mjs`.
+- Έκτακτες/ετήσιες ή παρατάσεις: προσθήκη στο `data/overrides.json` (μορφή `YYYY-MM-DD`).
+- Οι ημερομηνίες είναι ενδεικτικές· το site το δηλώνει ρητά.
 
-Copyright D.P. Accounting Solutions. All rights reserved.
+## Φόρμα επικοινωνίας
 
-## Contact
+FormSubmit → dpeconsolutions@gmail.com. Το κρυφό πεδίο «Πηγή» συμπληρώνεται από `?utm_source=` / `?utm_campaign=` του link (χωρίς cookies), ώστε κάθε αίτημα να δείχνει από ποιο κανάλι ήρθε.
 
-- Email: dpeconsolutions@gmail.com
-- Phone: +30 243 107 6222
+## Έλεγχοι πριν από merge
+
+```bash
+node scripts/set-base-url.mjs --check
+```
+
+```bash
+node -e "JSON.parse(require('fs').readFileSync('data/deadlines.json'))" && echo OK
+```
+
+Οπτικός έλεγχος desktop & mobile σε τοπικό server· 0 σφάλματα στην κονσόλα.
+
+© D.P. Accounting Solutions. All rights reserved.

@@ -1,10 +1,8 @@
 (() => {
   'use strict';
-  const root = document.documentElement;
   const navToggle = document.getElementById('navToggle');
   const siteNav = document.getElementById('siteNav');
   const topbar = document.getElementById('topbar');
-  const themeToggle = document.getElementById('themeToggle');
   const scene = document.getElementById('ledgerScene');
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -30,14 +28,6 @@
     });
     ticking = true;
   }, { passive: true });
-
-  const storedTheme = localStorage.getItem('dp-theme');
-  if (storedTheme === 'light') root.dataset.theme = 'light';
-  themeToggle?.addEventListener('click', () => {
-    const light = root.dataset.theme !== 'light';
-    root.dataset.theme = light ? 'light' : 'dark';
-    localStorage.setItem('dp-theme', light ? 'light' : 'dark');
-  });
 
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -72,6 +62,16 @@
   }));
 
   const form = document.querySelector('.contact-form');
+
+  /* Πηγή επαφής: διαβάζει ?utm_source (π.χ. gbp, facebook) για να ξέρουμε από πού ήρθε το αίτημα.
+     Μόνο στο πεδίο της φόρμας — χωρίς cookies ή αποθήκευση. */
+  const leadSource = document.getElementById('leadSource');
+  if (leadSource) {
+    const q = new URLSearchParams(location.search);
+    const src = (q.get('utm_source') || '').replace(/[^\w\-. ]/g, '').slice(0, 40);
+    const camp = (q.get('utm_campaign') || '').replace(/[^\w\-. ]/g, '').slice(0, 40);
+    if (src) leadSource.value = camp ? `${src} / ${camp}` : src;
+  }
   form?.addEventListener('submit', event => {
     const submit = form.querySelector('.form-submit');
     if (!form.checkValidity()) {

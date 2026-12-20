@@ -153,7 +153,7 @@
 
   /* ---- Tilt cards με glare ---- */
   const TILT =
-    '.system-stack article,.audience-grid article,.contact-form,.firm-portrait,' +
+    '.system-stack article,.audience-grid article,.contact-form,.office-card,' +
     '.tool-card,.info-card,.article-card,.editorial-policy>div,.cta-panel,.center-card,.quote';
   if (fine.matches) {
     document.querySelectorAll(TILT).forEach(el => {
