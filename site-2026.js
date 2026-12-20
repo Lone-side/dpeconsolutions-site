@@ -1,10 +1,8 @@
 (() => {
   'use strict';
-  const root = document.documentElement;
   const navToggle = document.getElementById('navToggle');
   const siteNav = document.getElementById('siteNav');
   const topbar = document.getElementById('topbar');
-  const themeToggle = document.getElementById('themeToggle');
   const scene = document.getElementById('ledgerScene');
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -30,14 +28,6 @@
     });
     ticking = true;
   }, { passive: true });
-
-  const storedTheme = localStorage.getItem('dp-theme');
-  if (storedTheme === 'light') root.dataset.theme = 'light';
-  themeToggle?.addEventListener('click', () => {
-    const light = root.dataset.theme !== 'light';
-    root.dataset.theme = light ? 'light' : 'dark';
-    localStorage.setItem('dp-theme', light ? 'light' : 'dark');
-  });
 
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {

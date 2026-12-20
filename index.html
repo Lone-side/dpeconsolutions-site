@@ -16,10 +16,10 @@
   <meta property="og:url" content="https://www.dpeconomy.dpdns.org/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home-2027.css?v=1.1">
+  <link rel="preload" href="assets/fonts/noto-serif-display-greek-4a2bfe.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-display-greek-f3ac34.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=1.0">
+  <link rel="stylesheet" href="home-2027.css?v=1.2">
   <link rel="stylesheet" href="motion-3d.css?v=1.1">
   <script>try{matchMedia("(prefers-reduced-motion:reduce)").matches||(document.documentElement.className+=" m3d")}catch(e){}</script>
   <script type="application/ld+json">
@@ -74,6 +74,7 @@
           <div class="hero-actions">
             <a class="button primary" href="#contact">Κλείστε δωρεάν πρώτη συνάντηση <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="tel:+302431076222"><span class="pulse-dot"></span> 24310&nbsp;76222</a>
+            <a class="button secondary booking-link" data-booking href="#" target="_blank" rel="noopener" hidden>Διαλέξτε ώρα online <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-offer"><span aria-hidden="true">◆</span> 30′ γνωριμίας · χωρίς χρέωση και δέσμευση · στο γραφείο (Βενιζέλου 4) ή online</p>
           <ul class="trust-strip" aria-label="Βασικά χαρακτηριστικά">
@@ -109,6 +110,7 @@
 
     <!-- ═══════════════ PILLARS BAND ═══════════════ -->
     <section class="pillars-band" aria-label="Οι αρχές μας">
+      <h2 class="sr-only">Οι αρχές μας</h2>
       <div class="shell pillars-grid">
         <article class="reveal"><span class="pillar-num">I</span><h3>Συνέπεια</h3><p>Κάθε υποχρέωση σε τεκμηριωμένη, ελέγξιμη ροή — τίποτα στην τύχη.</p></article>
         <article class="reveal"><span class="pillar-num">II</span><h3>Τεχνολογία</h3><p>ERP, myDATA και ψηφιακές ροές στην υπηρεσία της λογιστικής κρίσης.</p></article>
@@ -281,12 +283,13 @@
             <li><span>02</span><div><strong>Τι λείπει ή εκκρεμεί</strong><small>Σημεία που χρειάζονται προσοχή ή οργάνωση.</small></div></li>
             <li><span>03</span><div><strong>Σαφής πρόταση</strong><small>Αντικείμενο, τρόπος συνεργασίας και αμοιβή — γραπτά.</small></div></li>
           </ul>
+          <div class="contact-booking" data-booking-wrap hidden><a class="button primary booking-link" data-booking href="#" target="_blank" rel="noopener" hidden>Διαλέξτε ώρα online <span aria-hidden="true">↗</span></a><small>ή συμπληρώστε τη φόρμα και θα σας καλέσουμε</small></div>
           <div class="direct-contact"><a href="tel:+302431076222"><small>ΤΗΛΕΦΩΝΟ</small><strong>24310&nbsp;76222</strong></a><a href="mailto:dpeconsolutions@gmail.com"><small>EMAIL</small><strong>dpeconsolutions@gmail.com</strong></a><a href="https://www.google.com/maps/search/?api=1&amp;query=%CE%92%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85+4+%CE%A4%CF%81%CE%AF%CE%BA%CE%B1%CE%BB%CE%B1" target="_blank" rel="noopener noreferrer"><small>ΓΡΑΦΕΙΟ</small><strong>Βενιζέλου 4, Τρίκαλα</strong></a></div>
         </div>
         <form class="contact-form reveal" action="https://formsubmit.co/dpeconsolutions@gmail.com" method="POST">
           <input type="hidden" name="_subject" value="Αίτημα δωρεάν πρώτης συνάντησης — D.P. Accounting Solutions">
           <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_next" value="https://www.dpeconomy.dpdns.org/thanks.html">
           <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
           <input type="hidden" name="Πηγή" id="leadSource" value="άμεση επίσκεψη">
@@ -305,10 +308,10 @@
 
   <footer class="footer">
     <div class="shell footer-main"><div class="footer-brand"><span class="brand-mark"><span>DP</span></span><div><strong>D.P. Accounting Solutions</strong><p>Λογιστική με τεχνολογική αντίληψη και προσωπική ευθύνη.</p></div></div><div class="footer-links"><div><small>ΠΛΟΗΓΗΣΗ</small><a href="#services">Υπηρεσίες</a><a href="consulting.html">Συμβουλευτική</a><a href="tools.html">Εργαλεία</a><a href="blog.html">Άρθρα</a></div><div><small>ΧΡΗΣΙΜΑ</small><a href="faq.html">Συχνές ερωτήσεις</a><a href="case-studies.html">Ροές εργασίας</a><a href="privacy.html">Πολιτική Απορρήτου</a><a href="sitemap.xml">Sitemap</a></div></div></div>
-    <div class="shell footer-bottom"><span>© <span id="year"></span> D.P. Accounting Solutions</span><span>Βενιζέλου 4 · Τρίκαλα</span><button type="button" id="themeToggle" aria-label="Ενεργοποίηση σκοτεινού ή φωτεινού θέματος"><span aria-hidden="true">◐</span> THEME</button></div>
+    <div class="shell footer-bottom"><span>© <span id="year"></span> D.P. Accounting Solutions</span><span>Βενιζέλου 4 · Τρίκαλα</span></div>
   </footer>
   <nav class="mobile-actions" aria-label="Γρήγορες ενέργειες"><a href="tel:+302431076222">Κλήση</a><a href="#contact">Δωρεάν συνάντηση ↗</a></nav>
-  <script src="site-2026.js?v=1.1" defer></script>
+  <script src="site-2026.js?v=1.2" defer></script>
   <script src="motion-3d.js?v=1.1" defer></script>
   <script src="home-2027.js?v=1.0" defer></script>
   <script src="radar.js?v=1.0" defer></script>

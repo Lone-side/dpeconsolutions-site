@@ -18,7 +18,9 @@ data/deadlines.json        Αυτόματα παραγόμενες προθεσ�
 data/overrides.json        Χειροκίνητες έκτακτες/ετήσιες προθεσμίες & παρατάσεις
 scripts/build-deadlines.mjs  Παράγει το deadlines.json (τρέχει καθημερινά από GitHub Action)
 scripts/set-base-url.mjs   Αλλάζει το δημόσιο domain σε όλα τα αρχεία
-site.config.json           Τρέχον δημόσιο base URL
+scripts/set-booking-url.mjs  Ενεργοποιεί/κρύβει τα κουμπιά online κράτησης
+fonts.css + assets/fonts/  Τοπικά fonts (χωρίς Google Fonts)
+site.config.json           Τρέχον base URL και booking URL
 docs/launch-checklist.md   Βήματα προώθησης (Google Business Profile, social, κριτικές)
 ```
 
@@ -41,6 +43,18 @@ node scripts/set-base-url.mjs https://www.νέο-domain.gr/
 ```
 
 Μετά: ενημέρωση `CNAME`, ρύθμιση custom domain + «Enforce HTTPS» στο GitHub → Settings → Pages, και νέα υποβολή sitemap στο Google Search Console.
+
+## Online κράτηση
+
+```bash
+node scripts/set-booking-url.mjs https://calendar.app.google/XXXX
+```
+
+```bash
+node scripts/set-booking-url.mjs --off
+```
+
+Χωρίς URL τα κουμπιά έχουν `hidden` (κανένα νεκρό link).
 
 ## Φορολογικό Ραντάρ
 
