@@ -72,6 +72,16 @@
   }));
 
   const form = document.querySelector('.contact-form');
+
+  /* Πηγή επαφής: διαβάζει ?utm_source (π.χ. gbp, facebook) για να ξέρουμε από πού ήρθε το αίτημα.
+     Μόνο στο πεδίο της φόρμας — χωρίς cookies ή αποθήκευση. */
+  const leadSource = document.getElementById('leadSource');
+  if (leadSource) {
+    const q = new URLSearchParams(location.search);
+    const src = (q.get('utm_source') || '').replace(/[^\w\-. ]/g, '').slice(0, 40);
+    const camp = (q.get('utm_campaign') || '').replace(/[^\w\-. ]/g, '').slice(0, 40);
+    if (src) leadSource.value = camp ? `${src} / ${camp}` : src;
+  }
   form?.addEventListener('submit', event => {
     const submit = form.querySelector('.form-submit');
     if (!form.checkValidity()) {

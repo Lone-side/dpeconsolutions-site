@@ -102,7 +102,7 @@ button{color:inherit}
 .data-plane b{font:11px var(--mono);letter-spacing:.12em;color:var(--mint);text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .data-plane i{display:block;height:2px;background:linear-gradient(90deg,var(--gold) 72%,rgba(255,255,255,.1) 72%);margin-top:10px}
 .plane-one{left:0;top:48px;transform:translateZ(-50px) rotateY(16deg);animation:plane-float 6s ease-in-out infinite}
-.plane-two{right:-10px;top:210px;transform:translateZ(80px) rotateY(-15deg);animation:plane-float 6s 1.5s ease-in-out infinite}
+.plane-two{right:-58px;top:236px;transform:translateZ(80px) rotateY(-15deg);animation:plane-float 6s 1.5s ease-in-out infinite}
 .plane-three{left:22px;bottom:40px;transform:translateZ(40px) rotateY(11deg);animation:plane-float 6s 3s ease-in-out infinite}
 .particle{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}
 .p1{left:15%;top:42%;animation:particle 5s infinite}
@@ -209,11 +209,6 @@ h2 em{font-style:italic;font-weight:400}
 /* ---------- Firm · quote ---------- */
 .firm-section{padding:130px 0;background:var(--paper-2);border-block:1px solid var(--line)}
 .firm-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:80px;align-items:center}
-.firm-portrait{aspect-ratio:1/1;max-width:340px;background:radial-gradient(circle at 30% 25%,#0d2547,var(--navy));display:grid;place-items:center;position:relative}
-.firm-portrait:before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(40,215,242,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(40,215,242,.1) 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(circle at 30% 25%,black,transparent 70%)}
-.firm-frame{position:absolute;inset:14px;border:1px solid rgba(217,184,113,.55);pointer-events:none}
-.firm-frame:before{content:'';position:absolute;inset:-8px;border:1px solid rgba(217,184,113,.2)}
-.firm-mark{font:400 96px/1 var(--serif);color:var(--gold-soft);transform:rotate(-3deg)}
 .firm-quote{font:400 clamp(28px,3vw,42px)/1.28 var(--serif);letter-spacing:-.012em;margin:18px 0 26px;position:relative;text-wrap:balance}
 .firm-quote em{font-style:italic;color:var(--gold-deep)}
 .quote-mark{position:absolute;left:-.55em;top:-.12em;font-size:1.6em;color:var(--gold);opacity:.55}
@@ -221,7 +216,6 @@ h2 em{font-style:italic;font-weight:400}
 .firm-points{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--line)}
 .firm-points li{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
 .firm-points span{color:var(--gold-deep);font-weight:800}
-.firm-note{font-size:12px;color:#67788d;margin:20px 0 0}
 
 /* ---------- Process · timeline ---------- */
 .process-section{padding:130px 0}
@@ -292,10 +286,58 @@ h2 em{font-style:italic;font-weight:400}
 @keyframes caret{50%{opacity:0}}
 
 /* ---------- Performance ---------- */
-.intro-section,.services-section,.technology-section,.audience-section,.firm-section,.process-section,.contact-section{content-visibility:auto;contain-intrinsic-size:auto 900px}
+/* content-visibility:auto αφαιρέθηκε: χαλούσε το scroll στα #anchors (π.χ. #contact στο κινητό). */
 .ledger-core,.orbit,.data-plane,.particle,.hero-ticker>div{will-change:transform}
 
 /* ---------- Responsive ---------- */
+/* ---------- Offer (δωρεάν πρώτη συνάντηση) ---------- */
+.hero-actions{margin-bottom:18px}
+.hero-offer{font:11px/1.6 var(--mono);letter-spacing:.06em;color:rgba(248,251,255,.62);margin:0 0 40px;max-width:640px}
+.hero-offer span{color:var(--gold);margin-right:6px}
+.offer-list{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-direction:column;gap:14px;max-width:500px}
+.offer-list li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.offer-list span{font:11px var(--mono);color:var(--gold);padding-top:3px}
+.offer-list strong{display:block;font-size:14.5px}
+.offer-list small{display:block;font-size:13px;color:rgba(248,251,255,.6)}
+
+/* ---------- Office card (#firm) ---------- */
+.office-card{background:radial-gradient(circle at 25% 15%,#0d2547,var(--navy));color:var(--white);padding:38px 34px;position:relative;border:1px solid rgba(217,184,113,.45);box-shadow:0 40px 90px -50px rgba(5,14,29,.8)}
+.office-card:before{content:'';position:absolute;inset:8px;border:1px solid rgba(217,184,113,.16);pointer-events:none}
+.office-code{font:9px var(--mono);letter-spacing:.2em;color:var(--gold)}
+.office-card address{font-style:normal;margin:18px 0 26px;display:flex;flex-direction:column}
+.office-card address strong{font:500 40px/1.1 var(--serif);color:var(--gold-soft);letter-spacing:-.01em}
+.office-card address span{font-size:15px;color:rgba(248,251,255,.75);margin-top:6px}
+.office-lines{list-style:none;padding:0;margin:0;border-top:1px solid rgba(217,184,113,.22)}
+.office-lines li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(217,184,113,.14);font-size:13px}
+.office-lines small{font:8.5px var(--mono);letter-spacing:.16em;color:#9aaba6;padding-top:4px}
+.office-lines a:hover{color:var(--gold-soft)}
+.office-map{display:inline-flex;gap:12px;margin-top:24px;font-size:13px;font-weight:800;color:var(--cyan-soft);border-bottom:1px solid rgba(40,215,242,.4);padding-bottom:3px;position:relative}
+.office-map:hover{color:#fff;border-color:#fff}
+
+/* ---------- Φορολογικό Ραντάρ ---------- */
+.radar-section{padding:120px 0;background:var(--paper)}
+.radar-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:28px;align-items:stretch}
+.radar-next{background:radial-gradient(900px 500px at 10% 0%,#0b2142,var(--navy) 65%);color:var(--white);padding:40px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;border:1px solid rgba(217,184,113,.35)}
+.radar-badge{font:9px var(--mono);letter-spacing:.18em;padding:6px 10px;border:1px solid rgba(93,242,194,.4);color:var(--mint);border-radius:99px}
+.radar-badge[data-u="urgent"]{border-color:rgba(255,138,101,.55);color:#ffab91}
+.radar-badge[data-u="soon"]{border-color:rgba(217,184,113,.6);color:var(--gold-soft)}
+.radar-next h3{font:500 clamp(26px,2.4vw,34px)/1.15 var(--serif);margin:22px 0 6px}
+.radar-next p{margin:0;color:rgba(248,251,255,.6);font-size:14px}
+.radar-count{display:flex;gap:12px;margin:30px 0 34px}
+.radar-count div{min-width:88px;padding:14px 12px 10px;border:1px solid rgba(217,184,113,.3);background:rgba(255,255,255,.03);text-align:center}
+.radar-count b{display:block;font:600 38px/1 var(--mono);color:var(--gold-soft)}
+.radar-count small{display:block;font:8.5px var(--mono);letter-spacing:.16em;color:#9aaba6;margin-top:8px}
+.radar-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);align-self:start}
+.radar-list li{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:17px 4px;border-bottom:1px solid var(--line)}
+.rl-dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(93,242,194,.15)}
+.radar-list li.soon .rl-dot{background:var(--gold);box-shadow:0 0 0 4px rgba(217,184,113,.18)}
+.radar-list li.urgent .rl-dot{background:#ff7a59;box-shadow:0 0 0 4px rgba(255,122,89,.16)}
+.rl-body strong{display:block;font-size:15px}
+.rl-body small{display:block;font-size:12.5px;color:var(--muted)}
+.rl-when{font:11px var(--mono);letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.radar-list li.urgent .rl-when{color:#c4492c;font-weight:600}
+.radar-note{font-size:12px;color:#67788d;margin:26px 0 0;max-width:760px}
+
 @media(max-width:1080px){
   :root{--shell:min(100% - 36px,960px)}
   .hero-layout{grid-template-columns:1fr .78fr}
@@ -311,6 +353,13 @@ h2 em{font-style:italic;font-weight:400}
   .audience-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:800px){
+  .radar-section{padding:85px 0}
+  .radar-layout{grid-template-columns:1fr}
+  .radar-next{padding:28px 22px}
+  .radar-count div{min-width:0;flex:1}
+  .office-card{padding:30px 24px}
+  .office-card address strong{font-size:32px}
+  .hero-offer{margin-bottom:30px}
   :root{--shell:calc(100% - 32px)}
   html{scroll-padding-top:72px}
   .topbar{height:72px;background:rgba(5,14,29,.94);backdrop-filter:blur(16px)}
@@ -356,7 +405,6 @@ h2 em{font-style:italic;font-weight:400}
   .audience-grid{grid-template-columns:1fr;gap:12px}
   .audience-grid article{min-height:220px}
   .firm-grid{grid-template-columns:1fr;gap:44px}
-  .firm-portrait{max-width:260px;margin-inline:auto}
   .quote-mark{left:-.1em;top:-.55em}
   .form-row{grid-template-columns:1fr}
   .contact-form{padding:26px 20px}
