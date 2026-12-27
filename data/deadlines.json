@@ -1,14 +1,8 @@
 {
-  "generated": "2026-12-26T10:47:42.932Z",
+  "generated": "2026-12-27T10:56:27.083Z",
   "source": "auto: recurring rules + data/overrides.json",
   "note": "Ενδεικτικές ημερομηνίες. Οι έκτακτες/ετήσιες μπαίνουν από data/overrides.json.",
   "items": [
-    {
-      "date": "2026-12-26",
-      "name": "VIES / Intrastat",
-      "meta": "Ενδοκοινοτικές συναλλαγές",
-      "category": "other"
-    },
     {
       "date": "2026-12-31",
       "name": "ΦΠΑ — Περιοδική δήλωση",
