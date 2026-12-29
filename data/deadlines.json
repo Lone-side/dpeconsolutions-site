@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T12:46:39.074Z",
+  "generated": "2026-12-29T11:58:44.335Z",
   "source": "auto: recurring rules + data/overrides.json",
   "note": "Ενδεικτικές ημερομηνίες. Οι έκτακτες/ετήσιες μπαίνουν από data/overrides.json.",
   "items": [
@@ -140,6 +140,12 @@
       "name": "ΑΠΔ / Εισφορές ΕΦΚΑ",
       "meta": "Μισθοδοσία προηγ. μήνα",
       "category": "payroll"
+    },
+    {
+      "date": "2027-06-26",
+      "name": "VIES / Intrastat",
+      "meta": "Ενδοκοινοτικές συναλλαγές",
+      "category": "other"
     }
   ]
 }
